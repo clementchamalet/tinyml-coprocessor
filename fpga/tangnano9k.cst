@@ -1,0 +1,28 @@
+// Tang Nano 9K / GW1NR-9 example constraints.
+// SPI is routed to header J5 pins 5..8 (25..28).
+IO_LOC "clk" 52;
+IO_PORT "clk" PULL_MODE=UP;
+IO_LOC "rst_n" 3;
+IO_PORT "rst_n" PULL_MODE=UP;
+IO_LOC "spi_sck" 25;
+IO_LOC "spi_mosi" 26;
+IO_LOC "spi_miso" 27;
+IO_LOC "spi_cs_n" 28;
+IO_LOC "irq" 29;
+IO_PORT "spi_sck" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_PORT "spi_mosi" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_PORT "spi_miso" IO_TYPE=LVCMOS33 PULL_MODE=DOWN DRIVE=8;
+IO_PORT "spi_cs_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_PORT "irq" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "led[0]" 10;
+IO_LOC "led[1]" 11;
+IO_LOC "led[2]" 13;
+IO_LOC "led[3]" 14;
+IO_LOC "led[4]" 15;
+IO_LOC "led[5]" 16;
+IO_PORT "led[0]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_PORT "led[1]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_PORT "led[2]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_PORT "led[3]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_PORT "led[4]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_PORT "led[5]" IO_TYPE=LVCMOS18 DRIVE=8;

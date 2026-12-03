@@ -1,0 +1,27 @@
+{
+  "DESIGN_NAME": "top_tiny_tapeout",
+  "VERILOG_FILES": [
+    "dir::../rtl/mac_unit.v",
+    "dir::../rtl/memory_buffers.v",
+    "dir::../rtl/compute_core.v",
+    "dir::../rtl/bus_interface.v",
+    "dir::../rtl/top_coprocessor.v",
+    "dir::../rtl/top_tiny_tapeout.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 40.0,
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "PDN_MULTILAYER": false,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY_PCT": 40,
+  "RUN_POST_GRT_RESIZER_TIMING": true,
+  "MAX_FANOUT_CONSTRAINT": 8,
+  "RUN_CTS": true,
+  "RUN_MAGIC_DRC": true,
+  "RUN_LVS": true,
+  "RUN_KLAYOUT_DRC": true,
+  "ERROR_ON_MAGIC_DRC": false,
+  "ERROR_ON_LVS_ERROR": false
+}

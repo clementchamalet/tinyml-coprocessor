@@ -1,0 +1,30 @@
+# Python
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated model artifacts
+model/artifacts/
+model/artifacts_compact/
+
+# Simulation outputs
+sim/build/
+sim/sim_build*/
+sim/results.xml
+sim/dump.vcd
+
+# ASIC and FPGA runs
+asic/runs/
+runs-asic/
+fpga/build/
+
+# Local files
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+._*
